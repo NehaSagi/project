@@ -1,0 +1,129 @@
+/* General card styles */
+.card {
+    width: 350px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+  }
+  
+  .card-header {
+    position: relative;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .profile-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .status {
+    position: absolute;
+    right: 10px;
+    top: 20px;
+    background-color: #4caf50;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+  }
+  
+  .status-online {
+    background-color: #4caf50;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+  }
+  
+  .card-body {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .name {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  
+  .role {
+    font-size: 16px;
+    color: #6c757d;
+    margin-bottom: 10px;
+  }
+  
+  .bio {
+    font-size: 14px;
+    margin: 10px 0;
+    color: #555;
+  }
+  
+  .location {
+    font-size: 14px;
+    color: #6c757d;
+    margin-bottom: 20px;
+  }
+  
+  .skills {
+    margin-top: 20px;
+  }
+  
+  .skill {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 5px;
+    border-radius: 16px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .react {
+    background-color: #61dafb;
+  }
+  
+  .nodejs {
+    background-color: #68a063;
+    color: white;
+  }
+  
+  .uiux {
+    background-color: #ff5c8d;
+    color: white;
+  }
+  
+  .testing {
+    background-color: #f1a227;
+    color: white;
+  }
+  
+  .stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  
+  .stat {
+    text-align: center;
+  }
+  
+  .stat p {
+    margin-top: 5px;
+    font-weight: bold;
+  }
+  
+  .contact-info {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #6c757d;
+  }
+  
+  .contact-info p {
+    margin: 5px 0;
+  }
+  
